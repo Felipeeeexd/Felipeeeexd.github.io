@@ -1,0 +1,92 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para mi niña bonita ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔐 CONTRASEÑA -->
+<section id="lock" class="screen active">
+  <div class="card">
+    <h2>Pon la contraseña</h2>
+    <div class="small">(nuestra fecha especial!!)</div>
+
+    <div class="dots" id="dots">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+
+    <div class="keypad">
+      <button onclick="press('1')">1</button>
+      <button onclick="press('2')">2</button>
+      <button onclick="press('3')">3</button>
+      <button onclick="press('4')">4</button>
+      <button onclick="press('5')">5</button>
+      <button onclick="press('6')">6</button>
+      <button onclick="press('7')">7</button>
+      <button onclick="press('8')">8</button>
+      <button onclick="press('9')">9</button>
+      <button class="zero" onclick="press('0')">0</button>
+      <button class="del" onclick="del()">⌫</button>
+    </div>
+  </div>
+</section>
+
+<!-- 💌 BIENVENIDA -->
+<section id="main" class="screen">
+  <div class="card">
+    <h1>HOLA MI AMORRRR!!</h1>
+
+    <p class="text">
+      Esta mini página es un pequeño espacio para recordarte cuánto te amo.<br><br>
+      Aquí voy guardando algunos de los poemas que te he hecho y cosas que nacen de lo que siento por ti.<br><br>
+      Me gustaría irle agregando más con el tiempo, así que quédate pendiente!!!!
+    </p>
+
+    <button class="main-btn" onclick="goPoems()">Ver poemas ♡</button>
+    <button class="lock-btn" onclick="lock()">Bloquear</button>
+  </div>
+</section>
+
+<!-- 📜 POEMAS -->
+<section id="poems" class="screen">
+  <div class="card" style="padding-top:20px;">
+    
+    <!-- Casa a la izquierda y título centrado -->
+    <div style="display:flex; align-items:center; margin-bottom:10px; justify-content:center; position:relative;">
+      <button onclick="backMain()" style="position:absolute; left:0; font-size:1.5rem; background:none; border:none; color:#f5ecec; cursor:pointer;">⌂</button>
+      <h2 id="title" style="margin:0; font-size:1.4rem; text-align:center;">Mis poemitas para tu</h2>
+      <span id="position" style="font-size:1rem; opacity:0.7; margin-left:10px;">(1/10)</span>
+    </div>
+
+    <!-- Poema centrado con espacio reducido -->
+    <div class="poem-container" id="poem-container" style="flex-direction:column; align-items:center; gap:15px;">
+      <div class="poem-text" id="content" style="text-align:center; font-size:1rem; line-height:1.4;"></div>
+      <div class="image-placeholder" id="image-placeholder" style="margin-top:10px;">Imagen aquí</div>
+    </div>
+
+    <button class="arrow-left" onclick="prev()">←</button>
+    <button class="arrow-right" onclick="next()">→</button>
+  </div>
+</section>
+
+<!-- ✅ PÁGINA FINAL -->
+<section id="end" class="screen">
+  <div class="card">
+    <h1>Esto es todo POR AHORA</h1>
+    <p class="text">
+      Estoy aprendiendo a hacer páginas y quiero que la primera sea únicamente por y para ti, vamos poco a poco jiji
+    </p>
+    <button class="main-btn" onclick="backMain()">🏠 Volver</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

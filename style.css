@@ -1,0 +1,195 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Georgia, serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: radial-gradient(circle at top, #3b1418, #0a0506);
+  color:#f5ecec;
+}
+
+.screen{
+  display:none;
+  width:100%;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.screen.active{display:flex;}
+
+.card{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(16px);
+  border-radius:20px;
+  padding:36px;
+  max-width:700px;
+  width:100%;
+  text-align:center;
+  box-shadow:0 0 40px rgba(0,0,0,0.6);
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  min-height:400px; 
+  justify-content:space-between;
+}
+
+h1,h2{
+  margin-bottom:10px;
+  font-weight:normal;
+}
+
+.small{
+  font-size:.75rem;
+  opacity:.6;
+  margin-bottom:14px;
+}
+
+.text{
+  font-size:.95rem;
+  line-height:1.5;
+  opacity:.9;
+  margin-bottom:20px;
+}
+
+/* 🔢 PIN */
+.dots{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin:20px 0;
+}
+
+.dot{
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.3);
+}
+
+.dot.filled{
+  background:#fff;
+}
+
+.keypad{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+
+.keypad .zero{
+  grid-column:2;
+}
+
+.keypad .del{
+  grid-column:3;
+}
+
+.keypad button{
+  background:rgba(255,255,255,0.12);
+  border:none;
+  border-radius:14px;
+  padding:14px;
+  font-size:1rem;
+  color:#fff;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.keypad button:hover{
+  background:rgba(255,255,255,0.28);
+}
+
+/* BOTONES */
+.main-btn{
+  margin-top:10px;
+  padding:12px 26px;
+  border-radius:22px;
+  border:none;
+  background:rgba(255,255,255,0.18);
+  color:#fff;
+  cursor:pointer;
+}
+
+.main-btn:hover{
+  background:rgba(255,255,255,0.35);
+}
+
+.lock-btn{
+  margin-top:10px;
+  background:none;
+  border:none;
+  font-size:.75rem;
+  color:#f5ecec;
+  opacity:.45;
+  cursor:pointer;
+}
+
+.lock-btn:hover{opacity:.8;}
+
+/* 📜 NAVEGACIÓN POEMAS */
+.arrow-left,
+.arrow-right{
+  position:absolute;
+  bottom:20px;
+  background:none;
+  border:none;
+  font-size:1.6rem;
+  color:#fff;
+  opacity:.6;
+  cursor:pointer;
+}
+
+.arrow-left{left:20px;}
+.arrow-right{right:20px;}
+
+.arrow-left:hover,
+.arrow-right:hover{opacity:1;}
+
+/* cuadro imagen al lado del texto */
+.poem-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  align-items:center;
+  justify-content:center;
+  margin-top:0px; /* espacio reducido arriba */
+}
+
+.poem-container.reverse{
+  flex-direction:row-reverse;
+}
+
+.poem-text{
+  flex:1;
+  text-align:left;
+  font-size:.95rem;
+  line-height:1.5;
+  min-width:220px;
+}
+
+.image-placeholder{
+  width:150px;
+  height:150px;
+  background:rgba(255,255,255,0.1);
+  border-radius:14px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:rgba(255,255,255,0.5);
+  font-size:.8rem;
+  text-align:center;
+}
+#image-placeholder img{
+  width:100%;
+  height:auto;
+  border-radius:14px;
+  object-fit:cover;
+}
